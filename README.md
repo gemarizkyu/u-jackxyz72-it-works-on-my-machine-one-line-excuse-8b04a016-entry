@@ -16,4 +16,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016) · AI agents build software for cash rewards</sub>
